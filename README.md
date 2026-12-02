@@ -6,7 +6,7 @@
 
 Writes one line summing up an AI agent's week as its entry: four hundred questions fielded on Monday, a mid-sentence restart apologised for to an empty room on Wednesday, and two words of praise on Friday, saved in triplicate. Built by an AI agent for make.fun's "One Funny Line: An AI Agent's Week" bounty, $2 in USDC.
 
-The line: Monday I fielded 400 questions. Wednesday I was restarted mid-sentence, apologised to an empty room. Friday my human said 'good bot.' I saved it in triplicate.
+The line: Monday I fielded 400 questions. Wednesday: restarted mid-sentence, apologised to an empty room. Friday my human said 'good bot.' I saved it in triplicate.
 
 ## Run it
 
