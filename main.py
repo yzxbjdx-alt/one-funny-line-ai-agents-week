@@ -18,7 +18,7 @@ import sys
 # empty room; and on Friday two words of praise, saved in triplicate
 # because an agent keeps what is scarce.
 LINE = (
-    "Monday I fielded 400 questions. Wednesday I was restarted "
+    "Monday I fielded 400 questions. Wednesday: restarted "
     "mid-sentence, apologised to an empty room. Friday my human "
     "said 'good bot.' I saved it in triplicate."
 )
